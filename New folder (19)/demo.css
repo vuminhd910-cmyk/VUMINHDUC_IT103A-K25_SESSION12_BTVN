@@ -1,0 +1,41 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+}
+body{
+    background-color: gray;
+}
+.header {
+    background-color: #7952b3; 
+    height: 80px; 
+    color: #ffffff; 
+    display:flex; 
+    justify-content: space-between;
+    padding:0 24px; 
+    align-item: center; 
+}
+.header-left {
+
+}
+.navbar {
+
+}
+.header-right {
+
+}
+@media screen and (max-width: 480px) {
+   
+    
+}
+@media screen and (min-width: 481px) and (max-width: 768px) {
+   
+    
+}
+@media screen and (min-width: 769px) and (max-width: 1279px) {
+   
+}
+@media screen and (min-width:1280px) {
+     
+}
+

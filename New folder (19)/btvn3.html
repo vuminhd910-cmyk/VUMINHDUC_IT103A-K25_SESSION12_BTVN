@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bảng giá</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        background: #f7f9fc;
+        color: #1f2937;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 60px auto;
+        padding: 0 20px;
+        text-align: center;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        background: #eef2ff;
+        color: #4f46e5;
+        border-radius: 999px;
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+
+      h1 {
+        font-size: 36px;
+        margin: 10px 0;
+      }
+
+      .subtitle {
+        color: #6b7280;
+        margin-bottom: 50px;
+      }
+
+      .pricing {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+      }
+
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 30px;
+        border: 1px solid #e5e7eb;
+        text-align: left;
+        transition: 0.3s;
+      }
+      .card h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .price {
+        font-size: 34px;
+        font-weight: bold;
+        color: #2563eb;
+      }
+
+      .price span {
+        font-size: 14px;
+        font-weight: normal;
+        color: #6b7280;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 25px 0;
+      }
+
+      ul li {
+        margin-bottom: 14px;
+        display: flex;
+        align-items: center;
+        font-size: 15px;
+      }
+
+      ul li::before {
+        content: "✔";
+        color: #22c55e;
+        font-weight: bold;
+        margin-right: 10px;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 14px;
+        border-radius: 10px;
+        border: 1px solid #2563eb;
+        background: transparent;
+        color: #2563eb;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        opacity: 0.9;
+      }
+
+      .contact {
+        color: #2563eb;
+        font-weight: bold;
+        font-size: 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="badge">Bảng giá</div>
+      <h1>Chọn gói phù hợp với bạn</h1>
+      <p class="subtitle">Linh hoạt và phù hợp với mọi nhu cầu học tập</p>
+
+      <div class="pricing">
+        <div class="card">
+          <h3>Cơ bản</h3>
+          <div class="price">499.000đ <span>/tháng</span></div>
+
+          <ul>
+            <li>Truy cập 50+ khóa học</li>
+            <li>Học trên mọi thiết bị</li>
+            <li>Hỗ trợ cộng đồng</li>
+            <li>Chứng chỉ</li>
+            <li>Hỗ trợ 1-1</li>
+          </ul>
+
+          <button class="btn">Chọn gói</button>
+        </div>
+        <div class="card highlight">
+          <h3>Chuyên nghiệp</h3>
+          <div class="price">999.000đ <span>/tháng</span></div>
+
+          <ul>
+            <li>Truy cập tất cả khóa học</li>
+            <li>Học trên mọi thiết bị</li>
+            <li>Hỗ trợ cộng đồng</li>
+            <li>Chứng chỉ sau mỗi khóa học</li>
+            <li>Hỗ trợ 1-1 với mentor</li>
+          </ul>
+
+          <button class="btn primary">Chọn gói</button>
+        </div>
+        <div class="card">
+          <h3>Doanh nghiệp</h3>
+          <div class="contact">Liên hệ</div>
+
+          <ul>
+            <li>Tất cả tính năng Pro</li>
+            <li>Quản lý nhóm học viên</li>
+            <li>Báo cáo tiến độ chi tiết</li>
+            <li>Khóa học tùy chỉnh</li>
+            <li>Hỗ trợ chuyên dụng</li>
+          </ul>
+
+          <button class="btn">Liên hệ</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

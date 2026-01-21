@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Footer</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      footer {
+        background: linear-gradient(135deg, #0f172a, #020617);
+        color: #cbd5e1;
+        padding: 50px 0 20px;
+      }
+
+      .footer-container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 20px;
+      }
+
+      .footer-top {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+        gap: 40px;
+      }
+
+      .footer-col h4 {
+        color: #fff;
+        font-size: 16px;
+        margin-bottom: 16px;
+      }
+
+      .footer-col p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+
+      .footer-col ul li {
+        margin-bottom: 10px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      .footer-col ul li:hover {
+        color: #38bdf8;
+      }
+
+      .socials {
+        display: flex;
+        gap: 12px;
+      }
+
+      .socials a {
+        width: 36px;
+        height: 36px;
+        background: #1e293b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+      }
+
+      .socials a:hover {
+        background: #2563eb;
+      }
+
+      .footer-bottom {
+        margin-top: 40px;
+        border-top: 1px solid #1e293b;
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        font-size: 14px;
+      }
+
+      .footer-bottom span {
+        color: #e11d48;
+      }
+
+      @media (max-width: 900px) {
+        .footer-top {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 500px) {
+        .footer-top {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-col">
+            <h4>EduLearn</h4>
+            <p>
+              Nền tảng học trực tuyến hàng đầu, mang đến trải nghiệm học tập tốt
+              nhất cho mọi người.
+            </p>
+
+            <div class="socials">
+              <a href="#">T</a>
+              <a href="#">F</a>
+              <a href="#">I</a>
+              <a href="#">Y</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Khóa học</h4>
+            <ul>
+              <li>Lập trình</li>
+              <li>Thiết kế</li>
+              <li>Marketing</li>
+              <li>Kinh doanh</li>
+              <li>Ngoại ngữ</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Về chúng tôi</h4>
+            <ul>
+              <li>Giới thiệu</li>
+              <li>Đội ngũ</li>
+              <li>Sự nghiệp</li>
+              <li>Blog</li>
+              <li>Liên hệ</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Hỗ trợ</h4>
+            <ul>
+              <li>Trung tâm trợ giúp</li>
+              <li>FAQ</li>
+              <li>Chính sách</li>
+              <li>Điều khoản</li>
+              <li>Bảo mật</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Liên hệ</h4>
+            <ul>
+              <li>📧 info@edulearn.vn</li>
+              <li>📞 1900 1234</li>
+              <li>📍 Hà Nội, Việt Nam</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 EduLearn. Tất cả quyền được bảo lưu.</p>
+          <p>Được thiết kế với <span>❤</span> bởi EduLearn Team</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
